@@ -1,0 +1,45 @@
+{
+  "name": "roastmymac",
+  "version": "0.1.0",
+  "main": "src/cli.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/roastmymac.js"
+  },
+  "keywords": [
+    "mac",
+    "macos",
+    "roast",
+    "cli",
+    "fun",
+    "terminal",
+    "privacy",
+    "offline"
+  ],
+  "author": "Prawal Pokharel",
+  "license": "MIT",
+  "description": "Let your laptop roast you. A read-only look at your Mac, a roast in the terminal and a shareable card. Offline, counts only.",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  },
+  "bin": {
+    "roastmymac": "bin/roastmymac.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prawalpokharel/roastmymac.git"
+  },
+  "homepage": "https://github.com/prawalpokharel/roastmymac#readme",
+  "bugs": {
+    "url": "https://github.com/prawalpokharel/roastmymac/issues"
+  }
+}
